@@ -1,0 +1,10 @@
+.vscode/
+.idea/
+build/
+.dart_tool/
+.packages
+.pub/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
